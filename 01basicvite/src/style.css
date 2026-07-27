@@ -1,0 +1,6 @@
+@import "tailwindcss";
+@plugin "daisyui";
+@theme{
+    --breakpoint-*: initial;
+    --breakpoint-3xl: 120rem;
+}
